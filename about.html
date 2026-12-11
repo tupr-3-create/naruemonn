@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ประวัติส่วนตัว | สัญชัย วัชรพรรณ</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+/* ===== ธีมสีพาสเทล (Tailwind CDN) ===== */
+tailwind.config = { theme: { extend: {
+  colors: { ink:'#3B3355', pink:'#FFD3E4', lilac:'#E2D8FF', sky:'#CDE8FF', mint:'#CFF3E1', peach:'#FFE2CC', lemon:'#FFF4C2', cream:'#FFFBF5' },
+  fontFamily: { sans: ['Prompt','sans-serif'] } } } };
+</script>
+</head>
+<body class="bg-cream text-ink font-sans">
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b-2 border-ink">
+  <div class="max-w-6xl mx-auto px-5 py-3 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-lg">สัญชัย วัชรพรรณ</a>
+    <!-- เมนูลิงก์ทั้ง 5 หน้า (มุมขวาบน) -->
+    <nav class="hidden md:flex gap-1" aria-label="เมนูหลัก"><a href="index.html" class="rounded-full px-4 py-1.5 font-medium hover:bg-lilac">หน้าแรก</a><a href="about.html" class="rounded-full px-4 py-1.5 font-medium bg-ink text-white">ประวัติ</a><a href="projects.html" class="rounded-full px-4 py-1.5 font-medium hover:bg-lilac">ผลงาน</a><a href="activities.html" class="rounded-full px-4 py-1.5 font-medium hover:bg-lilac">กิจกรรม</a><a href="contact.html" class="rounded-full px-4 py-1.5 font-medium hover:bg-lilac">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden border-2 border-ink rounded-lg px-3 py-1 bg-lemon" aria-label="เปิดเมนู">☰</button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden px-5 pb-4 flex flex-col gap-1"><a href="index.html" class="block rounded-full px-4 py-1.5 font-medium hover:bg-lilac">หน้าแรก</a><a href="about.html" class="block rounded-full px-4 py-1.5 font-medium bg-ink text-white">ประวัติ</a><a href="projects.html" class="block rounded-full px-4 py-1.5 font-medium hover:bg-lilac">ผลงาน</a><a href="activities.html" class="block rounded-full px-4 py-1.5 font-medium hover:bg-lilac">กิจกรรม</a><a href="contact.html" class="block rounded-full px-4 py-1.5 font-medium hover:bg-lilac">ติดต่อ</a></nav>
+</header>
+<main class="max-w-6xl mx-auto px-5 py-12">
+  <h1 class="text-3xl md:text-5xl font-bold">ประวัติส่วนตัว</h1>
+  <div class="mt-8 grid md:grid-cols-5 gap-8">
+    <div class="md:col-span-2">
+      <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียนหรือรูปของคุณ: images/about.jpg -->
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-2xl border-2 border-ink shadow-[6px_6px_0_#3B3355]">
+    </div>
+    <div class="md:col-span-3 space-y-6">
+      <section class="card p-6 bg-sky">
+        <h2 class="font-bold text-xl">ข้อมูลทั่วไป</h2>
+        <dl class="mt-3 grid grid-cols-[auto_1fr] gap-x-5 gap-y-1">
+          <dt class="font-semibold">ชื่อ-สกุล</dt><dd>สัญชัย วัชรพรรณ</dd>
+          <dt class="font-semibold">โรงเรียน</dt><dd>เตรียมอุดมศึกษาพัฒนาการ รัชดา</dd>
+          <dt class="font-semibold">ระดับชั้น</dt><dd>มัธยมศึกษาปีที่ 6 (แผนการเรียนวิทย์-คณิต)</dd>
+          <dt class="font-semibold">GPAX</dt><dd>3.85 (ตัวอย่าง: แก้เป็นเกรดจริง)</dd>
+          <dt class="font-semibold">เป้าหมาย</dt><dd>คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</dd>
+        </dl>
+      </section>
+      <section class="card p-6 bg-peach">
+        <h2 class="font-bold text-xl">ประวัติการศึกษา</h2>
+        <ul class="mt-3 list-disc pl-5 space-y-1"><li>ม.4–ม.6: โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</li><li>ม.1–ม.3: (ใส่ชื่อโรงเรียนเดิมของคุณ)</li></ul>
+      </section>
+    </div>
+  </div>
+
+  <section class="mt-10 card p-6 md:p-8 bg-lemon">
+    <h2 class="font-bold text-2xl">Statement of Purpose</h2>
+    <p class="mt-3 leading-relaxed max-w-3xl">ผมสนใจการนำเทคโนโลยีมาแก้ปัญหาใกล้ตัว ตั้งแต่ ม.4 ผมเริ่มเขียนโปรแกรมและทำโครงงานตรวจคุณภาพน้ำให้ชุมชนใกล้โรงเรียน ประสบการณ์นี้ทำให้ผมเห็นว่าวิศวกรรมคอมพิวเตอร์เชื่อมความรู้คณิตศาสตร์ วิทยาศาสตร์ และการออกแบบเข้าด้วยกัน ผมอยากเรียนต่อสาขานี้เพื่อพัฒนาระบบที่ช่วยให้คนใช้ชีวิตง่ายขึ้น (ตัวอย่างข้อความ: เปลี่ยนเป็นเรื่องราวของคุณเอง)</p>
+  </section>
+
+  <section class="mt-10">
+    <h2 class="font-bold text-2xl">ทักษะความสามารถ</h2>
+    <div class="mt-5 grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="card p-5 bg-pink text-center"><div class="text-4xl">💻</div><p class="mt-2 font-semibold">เขียนโปรแกรม</p><p class="text-sm">Python, JavaScript</p></div>
+      <div class="card p-5 bg-mint text-center"><div class="text-4xl">🔬</div><p class="mt-2 font-semibold">วิจัยและทดลอง</p><p class="text-sm">ออกแบบการทดลอง</p></div>
+      <div class="card p-5 bg-sky text-center"><div class="text-4xl">🎨</div><p class="mt-2 font-semibold">ออกแบบ</p><p class="text-sm">Canva, Figma</p></div>
+      <div class="card p-5 bg-lilac text-center"><div class="text-4xl">🗣️</div><p class="mt-2 font-semibold">สื่อสาร</p><p class="text-sm">ไทย, อังกฤษ</p></div>
+    </div>
+  </section>
+</main>
+<footer class="bg-lilac border-t-2 border-ink mt-16"><div class="max-w-6xl mx-auto px-5 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+  <div><p class="font-bold">สัญชัย วัชรพรรณ</p><p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p></div>
+  <div class="flex flex-wrap gap-x-4 gap-y-1"><a href="index.html" class="underline">หน้าแรก</a><a href="about.html" class="underline">ประวัติ</a><a href="projects.html" class="underline">ผลงาน</a><a href="activities.html" class="underline">กิจกรรม</a><a href="contact.html" class="underline">ติดต่อ</a></div>
+  <p>© 2026 Student Portfolio</p></div></footer>
+<script>
+const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="800" height="600" fill="#E2D8FF"/><text x="400" y="310" font-size="32" text-anchor="middle" fill="#3B3355" font-family="sans-serif">Image</text></svg>');
+document.addEventListener('DOMContentLoaded', () => {
+  /* สไตล์กลาง: การ์ดและปุ่มแบบขอบหนา + เงาแข็ง */
+  const st = document.createElement('style');
+  st.textContent = `.card{background:#fff;border:2px solid #3B3355;border-radius:1rem;box-shadow:4px 4px 0 #3B3355;overflow:hidden}
+  .btn{display:inline-block;border:2px solid #3B3355;border-radius:999px;padding:.55rem 1.4rem;font-weight:600;box-shadow:3px 3px 0 #3B3355;transition:transform .15s,box-shadow .15s;cursor:pointer}
+  .btn:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 #3B3355}
+  a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #8B7BE8;outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}`;
+  document.head.appendChild(st);
+
+  document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('mobileMenu').classList.toggle('hidden'));
+
+  /* รูปที่โหลดไม่ขึ้น -> แสดงรูปสำรอง */
+  document.querySelectorAll('img').forEach(i => {
+    const fix = () => { i.src = FALLBACK; };
+    i.addEventListener('error', fix, { once: true });
+    if (i.complete && i.naturalWidth === 0) fix();
+  });
+
+  /* Lightbox: ใส่ data-lightbox ที่ <img> ใดก็ได้ */
+  const lb = document.createElement('div');
+  lb.className = 'fixed inset-0 z-50 hidden items-center justify-center bg-ink/80 p-4';
+  lb.innerHTML = '<button class="absolute top-4 right-5 text-white text-4xl" aria-label="ปิด">×</button><img class="max-h-[88vh] max-w-full rounded-xl border-4 border-white object-contain" alt="">';
+  document.body.appendChild(lb);
+  const closeLb = () => { lb.classList.add('hidden'); lb.classList.remove('flex'); };
+  lb.addEventListener('click', e => { if (e.target !== lb.querySelector('img')) closeLb(); });
+  document.querySelectorAll('[data-lightbox]').forEach(img => {
+    img.style.cursor = 'zoom-in';
+    img.addEventListener('click', () => {
+      lb.querySelector('img').src = img.src.replace('w=800', 'w=1600'); lb.querySelector('img').alt = img.alt;
+      lb.classList.remove('hidden'); lb.classList.add('flex');
+    });
+  });
+
+  /* กรองผลงาน */
+  const fbtn = document.querySelectorAll('[data-filter]');
+  fbtn.forEach(b => b.addEventListener('click', () => {
+    fbtn.forEach(x => { x.classList.remove('bg-ink','text-white'); x.classList.add('bg-white'); });
+    b.classList.add('bg-ink','text-white'); b.classList.remove('bg-white');
+    document.querySelectorAll('[data-cat]').forEach(c => c.classList.toggle('hidden', b.dataset.filter !== 'all' && c.dataset.cat !== b.dataset.filter));
+  }));
+
+  /* Modal รายละเอียดผลงาน */
+  const modal = document.getElementById('modal');
+  if (modal) {
+    const hide = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+    modal.addEventListener('click', e => { if (e.target === modal) hide(); });
+    document.getElementById('modalClose').addEventListener('click', hide);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') { hide(); closeLb(); } });
+    document.querySelectorAll('.open-modal').forEach(btn => btn.addEventListener('click', () => {
+      const card = btn.closest('[data-cat]'), img = card.querySelector('img');
+      document.getElementById('mImg').src = img.src.replace('w=800','w=1400');
+      document.getElementById('mTitle').textContent = card.dataset.title;
+      document.getElementById('mTag').textContent = card.dataset.tag;
+      document.getElementById('mDesc').textContent = card.dataset.desc;
+      modal.classList.remove('hidden'); modal.classList.add('flex');
+    }));
+  } else document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+
+  /* ฟอร์มติดต่อ (ตัวอย่าง: ยังไม่ส่งข้อมูลไปเซิร์ฟเวอร์) */
+  const form = document.getElementById('contactForm');
+  form?.addEventListener('submit', e => {
+    e.preventDefault();
+    document.getElementById('formMsg').textContent = 'ส่งข้อความเรียบร้อยแล้ว ขอบคุณที่ติดต่อมาครับ';
+    form.reset();
+  });
+});
+
+</script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>สัญชัย วัชรพรรณ | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+/* ===== ธีมสีพาสเทล (Tailwind CDN) ===== */
+tailwind.config = { theme: { extend: {
+  colors: { ink:'#3B3355', pink:'#FFD3E4', lilac:'#E2D8FF', sky:'#CDE8FF', mint:'#CFF3E1', peach:'#FFE2CC', lemon:'#FFF4C2', cream:'#FFFBF5' },
+  fontFamily: { sans: ['Prompt','sans-serif'] } } } };
+</script>
+</head>
+<body class="bg-cream text-ink font-sans">
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b-2 border-ink">
+  <div class="max-w-6xl mx-auto px-5 py-3 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-lg">นฤมน พลรักษ์</a>
+    <!-- เมนูลิงก์ทั้ง 5 หน้า (มุมขวาบน) -->
+    <nav class="hidden md:flex gap-1" aria-label="เมนูหลัก"><a href="index.html" class="rounded-full px-4 py-1.5 font-medium bg-ink text-white">หน้าแรก</a><a href="about.html" class="rounded-full px-4 py-1.5 font-medium hover:bg-lilac">ประวัติ</a><a href="projects.html" class="rounded-full px-4 py-1.5 font-medium hover:bg-lilac">ผลงาน</a><a href="activities.html" class="rounded-full px-4 py-1.5 font-medium hover:bg-lilac">กิจกรรม</a><a href="contact.html" class="rounded-full px-4 py-1.5 font-medium hover:bg-lilac">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden border-2 border-ink rounded-lg px-3 py-1 bg-lemon" aria-label="เปิดเมนู">☰</button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden px-5 pb-4 flex flex-col gap-1"><a href="index.html" class="block rounded-full px-4 py-1.5 font-medium bg-ink text-white">หน้าแรก</a><a href="about.html" class="block rounded-full px-4 py-1.5 font-medium hover:bg-lilac">ประวัติ</a><a href="projects.html" class="block rounded-full px-4 py-1.5 font-medium hover:bg-lilac">ผลงาน</a><a href="activities.html" class="block rounded-full px-4 py-1.5 font-medium hover:bg-lilac">กิจกรรม</a><a href="contact.html" class="block rounded-full px-4 py-1.5 font-medium hover:bg-lilac">ติดต่อ</a></nav>
+</header>
+<main>
+<section class="max-w-6xl mx-auto px-5 py-14 grid md:grid-cols-2 gap-10 items-center">
+  <div>
+    <h1 class="text-4xl md:text-6xl font-bold leading-tight">สวัสดีค่ะ<br>
+      ดิฉัน นางสาวนฤมน พลรักษ์</h1>
+    <p class="mt-5 text-lg leading-relaxed max-w-md">นักเรียนชั้น ม.5 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา ตั้งใจเข้าศึกษาต่อ <b>คณะวิทยาศาสตร์</b> </p>
+    <div class="mt-8 flex flex-wrap gap-4">
+      <a href="projects.html" class="btn bg-pink">ดูผลงานทั้งหมด</a>
+      <a href="contact.html" class="btn bg-mint">ติดต่อฉัน</a>
+    </div>
+  </div>
+  <div class="justify-self-center w-full max-w-sm bg-lilac border-2 border-ink rounded-t-[999px] rounded-b-3xl p-4 shadow-[6px_6px_0_#3B3355]">
+    <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+    <img src="images/S__34136074.jpg" alt="รูปโปรไฟล์ นฤมน พลรักษ์" class="w-full aspect-[3/4] object-cover rounded-t-[999px] rounded-b-2xl border-2 border-ink">
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-5">
+  <h2 class="text-2xl md:text-3xl font-bold">ผลงานเด่น</h2>
+  <div class="mt-6 grid md:grid-cols-3 gap-6">
+    <article class="card">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 1: images/highlight-1.jpg -->
+      <img src="images/S__34152453.jpg">
+      <div class="p-5"><h3 class="font-bold text-lg">ค่ายอาจารย์ใหญ่ ครั้งที่ 23</h3>
+        <p class="mt-2 text-sm">เข้าร่วมกิจกรรมเรียนรู้กายวิภาคศาสตร์ ศึกษาโครงสร้างร่างกายมนุษย์ และฝึกปฏิบัติทักษะพื้นฐานทางการแพทย์</p>
+        <a href="projects.html" class="inline-block mt-3 font-semibold underline">ดูรายละเอียด</a></div>
+    </article>
+    <article class="card">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 2: images/highlight-2.jpg -->
+      <img src="images/S__34136073.jpg" alt="แอปจัดตารางอ่านหนังสือ" class="w-full aspect-video object-cover">
+      <div class="p-5"><h3 class="font-bold text-lg">จิตอาสาโรงพยาบาลราชวิถี</h3>
+        <p class="mt-2 text-sm">ร่วมเป็นจิตอาสาช่วยอำนวยความสะดวกแก่ผู้ป่วย ให้คำแนะนำเบื้องต้น และช่วยเหลือเจ้าหน้าที่ภายในโรงพยาบาล</p>
+        <a href="projects.html" class="inline-block mt-3 font-semibold underline">ดูรายละเอียด</a></div>
+    </article>
+    <article class="card">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 3: images/highlight-3.jpg -->
+      <img src="images/S__34136075.jpg" alt="ผลงานศิลปะ" class="w-full aspect-video object-cover">
+      <div class="p-5"><h3 class="font-bold text-lg">เปิดบ้านเกษตรศาสตร์ (KU Open House)</h3>
+        <p class="mt-2 text-sm">เข้าร่วมกิจกรรม Open House ทดลองฝึกปฏิบัติการเจาะเลือด เรียนรู้ทักษะพื้นฐานทางวิทยาศาสตร์สุขภาพและการปฏิบัติจริง</p>
+        <a href="projects.html" class="inline-block mt-3 font-semibold underline">ดูรายละเอียด</a></div>
+    </article>
+  </div>
+</section>
+</main>
+<footer class="bg-lilac border-t-2 border-ink mt-16"><div class="max-w-6xl mx-auto px-5 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+  <div><p class="font-bold">สัญชัย วัชรพรรณ</p><p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p></div>
+  <div class="flex flex-wrap gap-x-4 gap-y-1"><a href="index.html" class="underline">หน้าแรก</a><a href="about.html" class="underline">ประวัติ</a><a href="projects.html" class="underline">ผลงาน</a><a href="activities.html" class="underline">กิจกรรม</a><a href="contact.html" class="underline">ติดต่อ</a></div>
+  <p>© 2026 Student Portfolio</p></div></footer>
+<script>
+const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="800" height="600" fill="#E2D8FF"/><text x="400" y="310" font-size="32" text-anchor="middle" fill="#3B3355" font-family="sans-serif">Image</text></svg>');
+document.addEventListener('DOMContentLoaded', () => {
+  /* สไตล์กลาง: การ์ดและปุ่มแบบขอบหนา + เงาแข็ง */
+  const st = document.createElement('style');
+  st.textContent = `.card{background:#fff;border:2px solid #3B3355;border-radius:1rem;box-shadow:4px 4px 0 #3B3355;overflow:hidden}
+  .btn{display:inline-block;border:2px solid #3B3355;border-radius:999px;padding:.55rem 1.4rem;font-weight:600;box-shadow:3px 3px 0 #3B3355;transition:transform .15s,box-shadow .15s;cursor:pointer}
+  .btn:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 #3B3355}
+  a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #8B7BE8;outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}`;
+  document.head.appendChild(st);
+
+  document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('mobileMenu').classList.toggle('hidden'));
+
+  /* รูปที่โหลดไม่ขึ้น -> แสดงรูปสำรอง */
+  document.querySelectorAll('img').forEach(i => {
+    const fix = () => { i.src = FALLBACK; };
+    i.addEventListener('error', fix, { once: true });
+    if (i.complete && i.naturalWidth === 0) fix();
+  });
+
+  /* Lightbox: ใส่ data-lightbox ที่ <img> ใดก็ได้ */
+  const lb = document.createElement('div');
+  lb.className = 'fixed inset-0 z-50 hidden items-center justify-center bg-ink/80 p-4';
+  lb.innerHTML = '<button class="absolute top-4 right-5 text-white text-4xl" aria-label="ปิด">×</button><img class="max-h-[88vh] max-w-full rounded-xl border-4 border-white object-contain" alt="">';
+  document.body.appendChild(lb);
+  const closeLb = () => { lb.classList.add('hidden'); lb.classList.remove('flex'); };
+  lb.addEventListener('click', e => { if (e.target !== lb.querySelector('img')) closeLb(); });
+  document.querySelectorAll('[data-lightbox]').forEach(img => {
+    img.style.cursor = 'zoom-in';
+    img.addEventListener('click', () => {
+      lb.querySelector('img').src = img.src.replace('w=800', 'w=1600'); lb.querySelector('img').alt = img.alt;
+      lb.classList.remove('hidden'); lb.classList.add('flex');
+    });
+  });
+
+  /* กรองผลงาน */
+  const fbtn = document.querySelectorAll('[data-filter]');
+  fbtn.forEach(b => b.addEventListener('click', () => {
+    fbtn.forEach(x => { x.classList.remove('bg-ink','text-white'); x.classList.add('bg-white'); });
+    b.classList.add('bg-ink','text-white'); b.classList.remove('bg-white');
+    document.querySelectorAll('[data-cat]').forEach(c => c.classList.toggle('hidden', b.dataset.filter !== 'all' && c.dataset.cat !== b.dataset.filter));
+  }));
+
+  /* Modal รายละเอียดผลงาน */
+  const modal = document.getElementById('modal');
+  if (modal) {
+    const hide = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+    modal.addEventListener('click', e => { if (e.target === modal) hide(); });
+    document.getElementById('modalClose').addEventListener('click', hide);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') { hide(); closeLb(); } });
+    document.querySelectorAll('.open-modal').forEach(btn => btn.addEventListener('click', () => {
+      const card = btn.closest('[data-cat]'), img = card.querySelector('img');
+      document.getElementById('mImg').src = img.src.replace('w=800','w=1400');
+      document.getElementById('mTitle').textContent = card.dataset.title;
+      document.getElementById('mTag').textContent = card.dataset.tag;
+      document.getElementById('mDesc').textContent = card.dataset.desc;
+      modal.classList.remove('hidden'); modal.classList.add('flex');
+    }));
+  } else document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+
+  /* ฟอร์มติดต่อ (ตัวอย่าง: ยังไม่ส่งข้อมูลไปเซิร์ฟเวอร์) */
+  const form = document.getElementById('contactForm');
+  form?.addEventListener('submit', e => {
+    e.preventDefault();
+    document.getElementById('formMsg').textContent = 'ส่งข้อความเรียบร้อยแล้ว ขอบคุณที่ติดต่อมาครับ';
+    form.reset();
+  });
+});
+
+</script>
+</body>
+</html>
